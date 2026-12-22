@@ -19,11 +19,13 @@ This portfolio documents my hands-on labs, practical projects, technical skills,
 
 ## About Me
 
-I am an IT professional with a background in software development, web application security and vulnerability assessment.
+I am an IT professional with a background in software development, web application security and technical problem-solving.
 
-I am currently expanding my practical knowledge in IT support, system administration and cybersecurity, with a particular interest in security operations and penetration testing.
+I am currently expanding my practical skills in IT support, system administration, IT infrastructure and cybersecurity.
 
-My goal is to develop practical technical skills through hands-on labs, independent projects and real-world problem-solving scenarios.
+I enjoy troubleshooting technical issues, understanding how systems work and finding effective solutions.
+
+This portfolio showcases my practical projects, hands-on labs and continuous professional development.
 
 ---
 
