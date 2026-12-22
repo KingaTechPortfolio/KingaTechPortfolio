@@ -51,7 +51,7 @@ This section will grow as I complete and document practical projects.
 
 | Project | Focus | Status |
 |---|---|---|
-| IT Support Home Lab | Troubleshooting, networking, ticketing and remote support | 🔄 In Progress |
+| [IT Support Home Lab](https://github.com/KingaTechPortfolio/it-support-home-lab) | Troubleshooting, networking, ticketing and remote support | 🔄 In Progress |
 
 Each completed project will include:
 
