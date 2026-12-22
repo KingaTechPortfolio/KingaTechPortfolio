@@ -41,7 +41,7 @@ My goal is to develop practical technical skills through hands-on labs, independ
 
 | Course / Learning Path | Provider | Status |
 |---|---|---|
-| Practical Help Desk | TCM Security | 📌 Planned |
+| Practical Help Desk | TCM Security | 🔄 In Progress |
 
 ---
 
@@ -51,7 +51,7 @@ This section will grow as I complete and document practical projects.
 
 | Project | Focus | Status |
 |---|---|---|
-| IT Support Home Lab | Troubleshooting, networking, ticketing and remote support | 📌 Planned |
+| IT Support Home Lab | Troubleshooting, networking, ticketing and remote support | 🔄 In Progress |
 
 Each completed project will include:
 
