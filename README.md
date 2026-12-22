@@ -31,11 +31,12 @@ This portfolio showcases my practical projects, hands-on labs and continuous pro
 
 ## Certifications
 
-| Certification | Provider | Status |
-|---|---|---|
-| CompTIA Security+ (SY0-701) | CompTIA | ✅ Completed |
-| Junior Penetration Tester (eJPT) | INE Security | ✅ Completed |
-| Web Application Penetration Tester (eWPT) | INE Security | ✅ Completed |
+| Certification | Provider |
+|---|---|
+| ✅ CompTIA Security+ (SY0-701) | CompTIA |
+| ✅ eJPT – Junior Penetration Tester | INE Security |
+| ✅ eWPT – Web Application Penetration Tester | INE Security |
+| ✅ Google Cybersecurity Professional Certificate | Google |
 
 ---
 
